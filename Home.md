@@ -135,12 +135,35 @@ inserir diagramas dos Casos de Uso (UML) e descrever brevemente.
 Inserir principais diagramas comportamentais da análise (principalmente, estados)
 
 ### 1.5  Dicionário de Dados
+<!--
 [classe/entidade]: [descrição da classe]
     
     EXEMPLO:
     CLIENTE: classe/entidade que representa as informações relativas ao cliente<br>
     CPF: atributo que representa o número de Cadastro de Pessoa Física para cada cliente da empresa.<br>
-    
+-->
+aluno: Classe que representa os dados do aluno.<br>
+aluno_nome: Atributo que representa o nome do aluno.<br>
+matrícula: Atributo que representa a matrícula do aluno.<br>
+codigo: Atributo que representa o código do aluno no sistema.<br> 
+responsável: Classe que representa o responsável pelo aluno.<br>
+responsavel_nome: Atributo que representa o nome do responsável<br>
+receber_notificacao: Atributo que representa a notificação que o responsável recebe quando seu filho chega atrasado ou falta aula.<br>
+endereco: Classe que representa os endereços do projeto.<br>
+cep: Atributo que representa o cep do endereço.<br>
+numero: Atributo que representa o número que é usado no endereço.<br>
+contato_tipo: Classe que representa o tipo do contato.<br>
+reponsável_contato:
+cidade:
+bairro:
+aluno_log:
+aluno_turma:
+horario:
+turma:
+curso:
+
+
+
 ## 2.    Projeto de Sistemas:
 ### 2.1  Projeto Arquitetural 
 #### 2.1.1   Plataforma de Implementação e Tecnologias
