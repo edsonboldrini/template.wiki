@@ -130,9 +130,11 @@ inserir diagramas dos Casos de Uso (UML) e descrever brevemente.
 ### 1.3  Modelagem Estrutural (Modelo Conceitual)
 ** ATENÇO: USAR Notação Entidade-Relacionamentos se estiver fazendo BD2 e o diagrama de classes se estiver fazendo Projeto de Sistemas**
 ![Alt text](https://github.com/edsonsb96/Topicos-Trabalho-BD2/blob/master/modelo_conceitual.jpg "Modelo Conceitual")
-###1.4  Modelagem Comportamental
+
+### 1.4  Modelagem Comportamental
 Inserir principais diagramas comportamentais da análise (principalmente, estados)
-###1.5  Dicionário de Dados
+
+### 1.5  Dicionário de Dados
 [classe/entidade]: [descrição da classe]
     
     EXEMPLO:
@@ -197,7 +199,7 @@ apresentar classes de acesso ao banco de dados. apresentar diagramas de sequênc
 
 No diagrama abaixo é destacado o padrão de projeto método fábrica que foi utilizado para melhorar a coesão e diminiuir o acoplamento entre as clases do sistema. O pode-se notar a classe FabricaDeFormatos cria os objetos FormatoPng, FormatoJpeg e FormatoGif tirando a dependencia entre a classes Main e essas classes. Vale ressaltar que o padrão utiliza um Interface Formato para diminiuir o acoplamento entre as classes.
 
-![Alt text](https://github.com/felipefo/poo2/blob/master/Padroes_de_Projeto/Cria%C3%A7%C3%A3o/metodo_fabrica/ImagemMetodoFabrica/padrao_metodo_fabrica_conversao_imagem.png)
+![Alt text]https://github.com/felipefo/poo2/blob/master/Padroes_de_Projeto/Cria%C3%A7%C3%A3o/metodo_fabrica/ImagemMetodoFabrica/padrao_metodo_fabrica_conversao_imagem.png)
 
 
 O padrão foi utilizado para resolver o problema de .....
@@ -227,7 +229,7 @@ O padrão foi utilizado para resolver o problema de .....
         b) obtenção de códigos reutilizados (caso tenha feito uso destes)
         c) fontes de estudo para desenvolvimento do projeto
         
-####3.4.2 INCLUSÃO DO SCRIPT PARA CRIAÇÃO DE TABELAS E INSERÇÃO DOS DADOS (ARQUIVO ÚNICO COM):
+#### 3.4.2 INCLUSÃO DO SCRIPT PARA CRIAÇÃO DE TABELAS E INSERÇÃO DOS DADOS (ARQUIVO ÚNICO COM):
         a) inclusão das instruções para criação das tabelas e estruturas de amazenamento do BD
         b) inclusão das instruções de inserção dos dados nas referidas tabelas
         c) inclusão das instruções para execução de outros procedimentos necessários
