@@ -266,6 +266,7 @@ OBS: Incluir para os tópicos 3.5.2 e 3.5.3 as instruções SQL + imagens (print
 #### 3.5.2	SELECT DAS TABELAS COM PRIMEIROS 10 REGISTROS INSERIDOS<br> 
     Data de Entrega: (Data a ser definida)
 <br>
+
 #### 3.5.3	SELECT DAS VISÕES COM PRIMEIROS 10 REGISTROS<br>
         a) Descrição da view sobre que grupos de usuários (operacional/estratégico) <br>
         e necessidade ela contempla.
@@ -273,6 +274,7 @@ OBS: Incluir para os tópicos 3.5.2 e 3.5.3 as instruções SQL + imagens (print
         destas características)
     Data de Entrega: (Data a ser definida)
 <br>
+
 #### 3.5.4	LISTA DE CODIGOS DAS FUNÇÕES, ASSERÇOES E TRIGGERS<br>
         Detalhamento sobre funcionalidade de cada código.
         a) Objetivo
@@ -280,6 +282,7 @@ OBS: Incluir para os tópicos 3.5.2 e 3.5.3 as instruções SQL + imagens (print
         c) exemplo de dados para aplicação
         d) resultados em forma de tabela/imagem
 <br>
+
 #### 3.5.5	Administração do banco de dados<br>
         Descrição detalhada sobre como serão executadas no banco de dados as <br>
         seguintes atividades.
@@ -288,6 +291,7 @@ OBS: Incluir para os tópicos 3.5.2 e 3.5.3 as instruções SQL + imagens (print
         c) Planejamento de rotinas de manutenção e monitoramento do banco
         d) Plano com frequencia de análises visando otimização de performance
 <br>
+
 #### 3.5.6	Backup do Banco de Dados<br>
         Detalhamento do backup.
         a) Tempo
@@ -303,8 +307,10 @@ OBS: Incluir para os tópicos 3.5.2 e 3.5.3 as instruções SQL + imagens (print
     b) Performance esperada VS Resultados obtidos
     c) Tabela de resultados comparando velocidades antes e depois da aplicação dos índices.
 <br>
+
     Data de Entrega: (Data a ser definida)
-<br>   
+<br>
+   
 #### 3.5.8	ANÁLISE DOS DADOS COM ORANGE<br>    
     a) aplicação de algoritmos e interpretação dos resultados
 <br>
@@ -315,9 +321,6 @@ OBS: Incluir para os tópicos 3.5.2 e 3.5.3 as instruções SQL + imagens (print
     Data de Entrega: (Data a ser definida)
 <br>
 ### 3.7	DIFICULDADES ENCONTRADAS PELO GRUPO<br>  
-
-
-
 
 # Gestão de Configuração
 ## 1.    Metodologia
