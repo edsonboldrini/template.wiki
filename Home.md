@@ -316,10 +316,11 @@ OBS: Incluir para os tópicos 3.5.2 e 3.5.3 as instruções SQL + imagens (print
 <br>
     Data de Entrega: (Data a ser definida)
 <br>
+
 ### 3.6	ATUALIZAÇÃO DA DOCUMENTAÇÃO/ SLIDES E ENTREGA FINAL<br>
-<br>
     Data de Entrega: (Data a ser definida)
 <br>
+
 ### 3.7	DIFICULDADES ENCONTRADAS PELO GRUPO<br>  
 
 # Gestão de Configuração
