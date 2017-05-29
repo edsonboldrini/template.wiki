@@ -278,6 +278,10 @@ OBS: Incluir para os tópicos 3.5.2 e 3.5.3 as instruções SQL + imagens (print
         b) Descrição das permissões de acesso e usuários correlacionados (após definição <br>
         destas características)
     Data de Entrega: (Data a ser definida)
+![Tabela 1](https://github.com/edsonsb96/template/blob/master/Prints%20BD2/Capturar.PNG)
+![Tabela 2](https://github.com/edsonsb96/template/blob/master/Prints%20BD2/Capturar_2.PNG)
+![Tabela 3](https://github.com/edsonsb96/template/blob/master/Prints%20BD2/Capturar_3.PNG)
+![Tabela 4](https://github.com/edsonsb96/template/blob/master/Prints%20BD2/Capturar_4.PNG)
 <br>
 
 #### 3.5.4	Lista de códigos das funções, asserções e triggers
