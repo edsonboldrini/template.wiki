@@ -129,7 +129,7 @@ inserir diagramas dos Casos de Uso (UML) e descrever brevemente.
 
 ### 1.3  Modelagem Estrutural (Modelo Conceitual)
 ** ATENÇO: USAR Notação Entidade-Relacionamentos se estiver fazendo BD2 e o diagrama de classes se estiver fazendo Projeto de Sistemas**
-![Alt text](https://github.com/edsonsb96/Topicos-Trabalho-BD2/blob/master/modelo_conceitual.jpg "Modelo Conceitual")
+![Alt text](https://github.com/edsonsb96/template/blob/master/modelo_conceitual.jpg)
 
 ### 1.4  Modelagem Comportamental
 Inserir principais diagramas comportamentais da análise (principalmente, estados)
@@ -222,7 +222,7 @@ apresentar classes de acesso ao banco de dados. apresentar diagramas de sequênc
 
 No diagrama abaixo é destacado o padrão de projeto método fábrica que foi utilizado para melhorar a coesão e diminiuir o acoplamento entre as clases do sistema. O pode-se notar a classe FabricaDeFormatos cria os objetos FormatoPng, FormatoJpeg e FormatoGif tirando a dependencia entre a classes Main e essas classes. Vale ressaltar que o padrão utiliza um Interface Formato para diminiuir o acoplamento entre as classes.
 
-![Alt text]https://github.com/felipefo/poo2/blob/master/Padroes_de_Projeto/Cria%C3%A7%C3%A3o/metodo_fabrica/ImagemMetodoFabrica/padrao_metodo_fabrica_conversao_imagem.png)
+![Alt text](https://github.com/felipefo/poo2/blob/master/Padroes_de_Projeto/Cria%C3%A7%C3%A3o/metodo_fabrica/ImagemMetodoFabrica/padrao_metodo_fabrica_conversao_imagem.png)
 
 
 O padrão foi utilizado para resolver o problema de .....
@@ -242,32 +242,37 @@ O padrão foi utilizado para resolver o problema de .....
     b) justifique!
 
 
-### 3.2	Modelo Lógico<br>
-### 3.3	MODELO FÍSICO<br>
-### 3.4	INSERT APLICADO NAS TABELAS DO BANCO DE DADOS<br>
-#### 3.4.1 DETALHAMENTO DAS INFORMAÇÕES
+### 3.2	Modelo Lógico
+![Alt text](https://github.com/edsonsb96/template/blob/master/modelo_logico.jpg)
+
+### 3.3	Modelo físico
+![Alt text](https://github.com/edsonsb96/template/blob/master/modelo_fisico.sql)
+
+### 3.4	Insert aplicado nas tabelas do banco de dados
+
+#### 3.4.1 Detalhamento das informações
         Detalhamento sobre as informações e processo de obtenção ou geração dos dados.
         Informar/referenciar todas as fontes usadas para:
         a) obtenção dos dados
         b) obtenção de códigos reutilizados (caso tenha feito uso destes)
         c) fontes de estudo para desenvolvimento do projeto
         
-#### 3.4.2 INCLUSÃO DO SCRIPT PARA CRIAÇÃO DE TABELAS E INSERÇÃO DOS DADOS (ARQUIVO ÚNICO COM):
+#### 3.4.2 Inclusão do script para criação de tabelas e inserção dos dados(arquivo único com):
         a) inclusão das instruções para criação das tabelas e estruturas de amazenamento do BD
         b) inclusão das instruções de inserção dos dados nas referidas tabelas
         c) inclusão das instruções para execução de outros procedimentos necessários
 
-### 3.5	TABELAS E PRINCIPAIS CONSULTAS<br>
+### 3.5	Tabelas e principais consultas
 #### 3.5.1	GERACAO DE DADOS (MÍNIMO DE 1,5 MILHÃO DE REGISTROS PARA PRINCIPAL RELAÇAO)<br>
     Data de Entrega: (Data a ser definida)
 <br>
 OBS: Incluir para os tópicos 3.5.2 e 3.5.3 as instruções SQL + imagens (print da tela) mostrando os resultados.<br>
 
-#### 3.5.2	SELECT DAS TABELAS COM PRIMEIROS 10 REGISTROS INSERIDOS<br> 
+#### 3.5.2	Select das tabelas com primeiros 10 registros inseridos 
     Data de Entrega: (Data a ser definida)
-<br>
 
-#### 3.5.3	SELECT DAS VISÕES COM PRIMEIROS 10 REGISTROS<br>
+
+#### 3.5.3	Select das visões com primeiros 10 registros
         a) Descrição da view sobre que grupos de usuários (operacional/estratégico) <br>
         e necessidade ela contempla.
         b) Descrição das permissões de acesso e usuários correlacionados (após definição <br>
@@ -275,7 +280,7 @@ OBS: Incluir para os tópicos 3.5.2 e 3.5.3 as instruções SQL + imagens (print
     Data de Entrega: (Data a ser definida)
 <br>
 
-#### 3.5.4	LISTA DE CODIGOS DAS FUNÇÕES, ASSERÇOES E TRIGGERS<br>
+#### 3.5.4	Lista de códigos das funções, asserções e triggers
         Detalhamento sobre funcionalidade de cada código.
         a) Objetivo
         b) Código do objeto (função/trigger/asserção)
@@ -302,7 +307,7 @@ OBS: Incluir para os tópicos 3.5.2 e 3.5.3 as instruções SQL + imagens (print
         f) Tempo para restauração (script sql)
 <br>
 
-#### 3.5.7	APLICAÇAO DE ÍNDICES E TESTES DE PERFORMANCE<br>
+#### 3.5.7	Aplicação de índices e testes de performance
     a) Lista de índices, tipos de índices com explicação de porque foram implementados
     b) Performance esperada VS Resultados obtidos
     c) Tabela de resultados comparando velocidades antes e depois da aplicação dos índices.
@@ -311,16 +316,16 @@ OBS: Incluir para os tópicos 3.5.2 e 3.5.3 as instruções SQL + imagens (print
     Data de Entrega: (Data a ser definida)
 <br>
    
-#### 3.5.8	ANÁLISE DOS DADOS COM ORANGE<br>    
+#### 3.5.8	Análise dos dados com orange
     a) aplicação de algoritmos e interpretação dos resultados
 <br>
     Data de Entrega: (Data a ser definida)
 <br>
 
-### 3.6	ATUALIZAÇÃO DA DOCUMENTAÇÃO/ SLIDES E ENTREGA FINAL<br>
+### 3.6	Atualização da documentação/slides e entrega final
     Data de Entrega: (Data a ser definida)
 
-### 3.7	DIFICULDADES ENCONTRADAS PELO GRUPO<br>  
+### 3.7	Dificuldades encontradas pelo grupo
 
 # Gestão de Configuração
 ## 1.    Metodologia
