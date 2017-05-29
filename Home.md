@@ -208,7 +208,7 @@ OBS: repetir as seções abaixo para cada subsistema
 
 #### 2.2.2.  Projeto da Interface com Usuário
 ##### Projeto da Visão
-A apresentação controle de acesso completa pode ser encontrada [aqui](https://github.com/edsonsb96/template/blob/master/Modelo_Tela.pdf). <br>
+A apresentação controle de acesso completa pode ser encontrada [aqui](https://github.com/edsonsb96/template/blob/master/Modelo_Tela.pdf).
 A apresentação acesso responsáveis completa pode ser encontrada [aqui](https://github.com/edsonsb96/template/blob/master/Cadastro%20RFID.pdf).
 
 ##### Projeto da Interação Humana
@@ -246,7 +246,7 @@ O padrão foi utilizado para resolver o problema de .....
 ![Alt text](https://github.com/edsonsb96/template/blob/master/modelo_logico.jpg)
 
 ### 3.3	Modelo físico
-![Alt text](https://github.com/edsonsb96/template/blob/master/modelo_fisico.sql)
+[Modelo físico](https://github.com/edsonsb96/template/blob/master/modelo_fisico.sql)
 
 ### 3.4	Insert aplicado nas tabelas do banco de dados
 
