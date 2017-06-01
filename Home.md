@@ -270,29 +270,31 @@ OBS: Incluir para os tópicos 3.5.2 e 3.5.3 as instruções SQL + imagens (print
 
 #### 3.5.2	Select das tabelas com primeiros 10 registros inseridos 
     Data de Entrega: (Data a ser definida)
-Tabela aluno<br>
+<br>Tabela aluno<br>
 ![Tabela 1](https://github.com/edsonsb96/template/blob/master/Prints%20BD2/Capturar.PNG)
-Tabela aluno_responsavel<br>
+<br>Tabela aluno_responsavel<br>
 ![Tabela 2](https://github.com/edsonsb96/template/blob/master/Prints%20BD2/Capturar_2.PNG)
-Tabela bairros<br>
+<br>Tabela bairros<br>
 ![Tabela 3](https://github.com/edsonsb96/template/blob/master/Prints%20BD2/Capturar_3.PNG)
-Tabela cidade<br>
+<br>Tabela cidade<br>
 ![Tabela 4](https://github.com/edsonsb96/template/blob/master/Prints%20BD2/Capturar_4.PNG)
-Tabela contato<br>
+<br>Tabela contato<br>
 ![Tabela 5](https://github.com/edsonsb96/template/blob/master/Prints%20BD2/Capturar_5.PNG)
-Tabela curso<br>
+<br>Tabela curso<br>
 ![Tabela 6](https://github.com/edsonsb96/template/blob/master/Prints%20BD2/Capturar_6.PNG)
-Tabela endereco<br>
+<br>Tabela endereco<br>
 ![Tabela 7](https://github.com/edsonsb96/template/blob/master/Prints%20BD2/Capturar_7.PNG)
-Tabela entrada_aluno<br>
+<br>Tabela entrada_aluno<br>
+![Tabela 7](https://github.com/edsonsb96/template/blob/master/Prints%20BD2/Capturar_7_1.PNG)
+<br>Tabela horario<br>
 ![Tabela 8](https://github.com/edsonsb96/template/blob/master/Prints%20BD2/Capturar_8.PNG)
-Tabela horario<br>
+<br>Tabela matricula<br>
 ![Tabela 9](https://github.com/edsonsb96/template/blob/master/Prints%20BD2/Capturar_9.PNG)
-Tabela matricula<br>
+<br>Tabela responsavel<br>
 ![Tabela 10](https://github.com/edsonsb96/template/blob/master/Prints%20BD2/Capturar_10.PNG)
-Tabela responsavel<br>
+<br>Tabela tipo_contato<br>
 ![Tabela 11](https://github.com/edsonsb96/template/blob/master/Prints%20BD2/Capturar_11.PNG)
-Tabela tipo_contato<br>
+<br>Tabela turma<br>
 ![Tabela 12](https://github.com/edsonsb96/template/blob/master/Prints%20BD2/Capturar_12.PNG)
 
 #### 3.5.3	Select das visões com primeiros 10 registros
