@@ -333,6 +333,10 @@ OBS: Incluir para os tópicos 3.5.2 e 3.5.3 as instruções SQL + imagens (print
         f) Tempo para restauração (script sql)
 <br>
 
+Tempo de backup: 14.55 Segundos
+Tamanho do Backup: 27 MB
+
+
 #### 3.5.7	Aplicação de índices e testes de performance
     a) Lista de índices, tipos de índices com explicação de porque foram implementados
     b) Performance esperada VS Resultados obtidos
