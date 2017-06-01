@@ -300,6 +300,8 @@ OBS: Incluir para os tópicos 3.5.2 e 3.5.3 as instruções SQL + imagens (print
 ![Tabela 12](https://github.com/edsonsb96/template/blob/master/Prints%20BD2/Capturar_12.PNG)
 
 #### 3.5.3	Select das visões com primeiros 10 registros
+[Script View](https://github.com/edsonsb96/template/blob/master/view)
+
         a) Descrição da view sobre que grupos de usuários (operacional/estratégico) <br>
         e necessidade ela contempla.
         b) Descrição das permissões de acesso e usuários correlacionados (após definição <br>
