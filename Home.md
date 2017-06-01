@@ -266,7 +266,8 @@ O padrão foi utilizado para resolver o problema de .....
 #### 3.5.1	GERACAO DE DADOS (MÍNIMO DE 1,5 MILHÃO DE REGISTROS PARA PRINCIPAL RELAÇAO)<br>
     Data de Entrega: (Data a ser definida)
 <br>
-![Geração de dados](https://github.com/edsonsb96/template/blob/master/gerar_dados.py)
+
+[Geração de dados](https://github.com/edsonsb96/template/blob/master/gerar_dados.py)
 
 OBS: Incluir para os tópicos 3.5.2 e 3.5.3 as instruções SQL + imagens (print da tela) mostrando os resultados.<br>
 
