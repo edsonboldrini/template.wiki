@@ -273,7 +273,7 @@ OBS: Incluir para os tópicos 3.5.2 e 3.5.3 as instruções SQL + imagens (print
 
 #### 3.5.2	Select das tabelas com primeiros 10 registros inseridos 
     Data de Entrega: (Data a ser definida)
-<br>Tabela aluno<br>
+<br>Tabela aluno<br>`select * from aluno limit 10`
 ![Tabela 1](https://github.com/edsonsb96/template/blob/master/Prints%20BD2/Capturar.PNG)
 <br>Tabela aluno_responsavel<br>
 ![Tabela 2](https://github.com/edsonsb96/template/blob/master/Prints%20BD2/Capturar_2.PNG)
@@ -342,8 +342,15 @@ OBS: Incluir para os tópicos 3.5.2 e 3.5.3 as instruções SQL + imagens (print
         f) Tempo para restauração (script sql)
 <br>
 
-Tempo de backup: 14.55 Segundos<br>
-Tamanho do Backup: 27 MB<br>
+`pg_dump.exe -U postgres -h localhost -d BD2 -p 5432 --format directory --file C:\Users\edson\Desktop\BD2_2.backup`
+Em diretório:<br>
+Tempo de backup: 27.79 Segundos<br>
+Tamanho do Backup: 27.0 MB<br>
+
+`pg_dump.exe -U postgres -h localhost -d BD2 -p 5432 --format tar --file C:\Users\edson\Desktop\BD2_2.backup`
+Em arquivo .tar:<br>
+Tempo de backup: 11.57 Segundos<br>
+Tamanho do Backup: 74.5 MB<br>
 
 
 #### 3.5.7	Aplicação de índices e testes de performance
