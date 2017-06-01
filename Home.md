@@ -270,7 +270,18 @@ OBS: Incluir para os tópicos 3.5.2 e 3.5.3 as instruções SQL + imagens (print
 
 #### 3.5.2	Select das tabelas com primeiros 10 registros inseridos 
     Data de Entrega: (Data a ser definida)
-
+![Tabela 1](https://github.com/edsonsb96/template/blob/master/Prints%20BD2/Capturar.PNG)
+![Tabela 2](https://github.com/edsonsb96/template/blob/master/Prints%20BD2/Capturar_2.PNG)
+![Tabela 3](https://github.com/edsonsb96/template/blob/master/Prints%20BD2/Capturar_3.PNG)
+![Tabela 4](https://github.com/edsonsb96/template/blob/master/Prints%20BD2/Capturar_4.PNG)
+![Tabela 5](https://github.com/edsonsb96/template/blob/master/Prints%20BD2/Capturar_5.PNG)
+![Tabela 6](https://github.com/edsonsb96/template/blob/master/Prints%20BD2/Capturar_6.PNG)
+![Tabela 7](https://github.com/edsonsb96/template/blob/master/Prints%20BD2/Capturar_7.PNG)
+![Tabela 8](https://github.com/edsonsb96/template/blob/master/Prints%20BD2/Capturar_8.PNG)
+![Tabela 9](https://github.com/edsonsb96/template/blob/master/Prints%20BD2/Capturar_9.PNG)
+![Tabela 10](https://github.com/edsonsb96/template/blob/master/Prints%20BD2/Capturar_10.PNG)
+![Tabela 11](https://github.com/edsonsb96/template/blob/master/Prints%20BD2/Capturar_11.PNG)
+![Tabela 12](https://github.com/edsonsb96/template/blob/master/Prints%20BD2/Capturar_12.PNG)
 
 #### 3.5.3	Select das visões com primeiros 10 registros
         a) Descrição da view sobre que grupos de usuários (operacional/estratégico) <br>
@@ -278,10 +289,7 @@ OBS: Incluir para os tópicos 3.5.2 e 3.5.3 as instruções SQL + imagens (print
         b) Descrição das permissões de acesso e usuários correlacionados (após definição <br>
         destas características)
     Data de Entrega: (Data a ser definida)
-![Tabela 1](https://github.com/edsonsb96/template/blob/master/Prints%20BD2/Capturar.PNG)
-![Tabela 2](https://github.com/edsonsb96/template/blob/master/Prints%20BD2/Capturar_2.PNG)
-![Tabela 3](https://github.com/edsonsb96/template/blob/master/Prints%20BD2/Capturar_3.PNG)
-![Tabela 4](https://github.com/edsonsb96/template/blob/master/Prints%20BD2/Capturar_4.PNG)
+
 <br>
 
 #### 3.5.4	Lista de códigos das funções, asserções e triggers
