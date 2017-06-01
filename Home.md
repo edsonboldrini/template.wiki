@@ -312,9 +312,9 @@ OBS: Incluir para os tópicos 3.5.2 e 3.5.3 as instruções SQL + imagens (print
 <br>
 
 #### 3.5.4	Lista de códigos das funções, asserções e triggers
-[Assertion](https://github.com/edsonsb96/template/blob/master/assertion)
-[Trigger](https://github.com/edsonsb96/template/blob/master/trigger)
-[Functions e Procedure](https://github.com/edsonsb96/template/blob/master/function_procedure)
+[Assertion](https://github.com/edsonsb96/template/blob/master/assertion) <br>
+[Trigger](https://github.com/edsonsb96/template/blob/master/trigger) <br>
+[Functions e Procedure](https://github.com/edsonsb96/template/blob/master/function_procedure) <br>
 
         Detalhamento sobre funcionalidade de cada código.
         a) Objetivo
