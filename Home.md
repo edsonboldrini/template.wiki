@@ -14,6 +14,11 @@ Trabalho desenvolvido durante as disciplinas de:
         
 # Sumário
 
+[Requisitos](https://github.com/edsonsb96/template/wiki/1.-Ger%C3%AAncia-de-Requisitos)
+[Desenvolvimento](https://github.com/edsonsb96/template/wiki/2.-Desenvolvimento-do-Sistema)
+[Configuração](https://github.com/edsonsb96/template/wiki/3.-Gest%C3%A3o-de-Configura%C3%A7%C3%A3o)
+[Projetos](https://github.com/edsonsb96/template/wiki/4.-Gest%C3%A3o-de-Projetos)
+[Qualidade](https://github.com/edsonsb96/template/wiki/5.-Ger%C3%AAncia-de-Qualidade)
 
 # Diário de Bordo
 
