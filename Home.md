@@ -1,4 +1,4 @@
-# TRABALHO INTEGRADO: Título do trabalho
+# TRABALHO INTEGRADO: Controle de entrada e saída de Alunos
 
 Trabalho desenvolvido durante as disciplinas de:
 - Banco de Dados 2
