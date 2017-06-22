@@ -1,9 +1,11 @@
 # TRABALHO INTEGRADO: Título do trabalho
 
 Trabalho desenvolvido durante as disciplinas de:
-- Banco de Dados 2, 
-//- Engenharia de Software, 
-//- Programação Orientada a Objetos 2,
+- Banco de Dados 2
+<!--
+- Engenharia de Software
+- Programação Orientada a Objetos 2 
+-->
 - Projeto de Sistemas
 
 
