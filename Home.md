@@ -2,12 +2,11 @@
 
 Trabalho desenvolvido durante as disciplinas de:
 - Banco de Dados 2
+- Projeto de Sistemas
 <!--
 - Engenharia de Software
 - Programação Orientada a Objetos 2 
 -->
-- Projeto de Sistemas
-
 
 **INTEGRANTES DO GRUPO:** 
 - Edson Simões Boldrini
